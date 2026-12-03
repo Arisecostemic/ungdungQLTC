@@ -1,13 +1,13 @@
 {
- "name": "Coinwise - Sổ thu chi",
- "short_name": "Coinwise",
+ "name": "MoneyPro - Sổ thu chi",
+ "short_name": "MoneyPro",
  "description": "Sổ thu chi cá nhân",
  "lang": "vi",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "background_color": "#EDF3EF",
- "theme_color": "#0B7A41",
+ "theme_color": "#A87440",
  "icons": [
   {
    "src": "icon-192.png",

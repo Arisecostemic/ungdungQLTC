@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
-<title>Coinwise</title>
-<meta name="description" content="Coinwise - sổ thu chi cá nhân">
+<title>MoneyPro</title>
+<meta name="description" content="MoneyPro - sổ thu chi cá nhân">
 <meta name="theme-color" content="#EDF3EF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0A130E" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Coinwise">
+<meta name="apple-mobile-web-app-title" content="MoneyPro">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="format-detection" content="telephone=no">
 <link rel="manifest" href="./manifest.webmanifest">
@@ -607,25 +607,20 @@ header{transition:margin-top .2s ease,opacity .16s ease;will-change:margin-top}
   .tabs{max-width:720px;margin:0 auto;width:100%}
   .note .big{font-size:44px}
 }
+
+.brandcard{display:flex;flex-direction:column;gap:10px}
+.brandname{display:flex;gap:8px}.brandname .minput{text-align:left;flex:1;min-width:0}.brandname .cta{white-space:nowrap}
+.logopick{display:flex;gap:10px;flex-wrap:wrap}
+.lp{width:62px;height:62px;border-radius:16px;border:2px solid var(--line);background:var(--surface-2);display:grid;place-items:center;padding:0;cursor:pointer;font-size:12px;font-weight:600;color:var(--muted);text-align:center;line-height:1.2}
+.lp.on{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.lp .logo{width:44px;height:44px}
+.lp-up{border-style:dashed}
 </style>
 </head>
 <body>
 <div class="app">
   <header>
-    <div class="brand"><svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" aria-hidden="true"><defs>
-<linearGradient id="Lgb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E8A4A"/><stop offset="1" stop-color="#05502C"/></linearGradient>
-<linearGradient id="Lgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E4F2E9"/></linearGradient>
-<linearGradient id="Lgl" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0E8A4A"/><stop offset="1" stop-color="#7CC242"/></linearGradient>
-<linearGradient id="Lgc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16A35A"/><stop offset="1" stop-color="#076436"/></linearGradient>
-<radialGradient id="Lsh" cx=".18" cy=".1" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
-<clipPath id="Lcl"><rect width="1024" height="1024" rx="228"/></clipPath></defs>
-<g clip-path="url(#Lcl)"><rect width="1024" height="1024" fill="url(#Lgb)"/><rect width="1024" height="1024" fill="url(#Lsh)"/><circle cx="512" cy="546" r="300" fill="#03391F"/>
-<circle cx="512" cy="512" r="300" fill="url(#Lgf)"/>
-<circle cx="512" cy="512" r="300" fill="none" stroke="#FFFFFF" stroke-width="34"/>
-<circle cx="512" cy="512" r="236" fill="none" stroke="#9CCB86" stroke-width="14" stroke-dasharray="4 22" stroke-linecap="round"/>
-<path d="M512 690 V470" stroke="#2E9E52" stroke-width="34" stroke-linecap="round" fill="none"/>
-<path d="M512 560 C420 560 368 498 366 420 C452 418 512 470 512 560 Z" fill="url(#Lgl)"/>
-<path d="M512 500 C512 398 578 330 676 326 C680 428 610 498 512 500 Z" fill="url(#Lgl)"/></g></svg><span class="bt">Coin<span>wise</span></span></div>
+    <div class="brand"><svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" aria-hidden="true"><defs><linearGradient id="Bbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFDF8"/><stop offset="1" stop-color="#E6DDD0"/></linearGradient><linearGradient id="Bsw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4EEE4"/><stop offset="1" stop-color="#DCCFBC"/></linearGradient><linearGradient id="Ba" gradientUnits="userSpaceOnUse" x1="230" y1="300" x2="430" y2="760"><stop offset="0" stop-color="#D9A86A"/><stop offset="1" stop-color="#8A5A2E"/></linearGradient><linearGradient id="Bb" gradientUnits="userSpaceOnUse" x1="380" y1="300" x2="560" y2="640"><stop offset="0" stop-color="#5A3516"/><stop offset="1" stop-color="#B98448"/></linearGradient><linearGradient id="Bc" gradientUnits="userSpaceOnUse" x1="480" y1="640" x2="700" y2="300"><stop offset="0" stop-color="#C99558"/><stop offset="1" stop-color="#E2B97E"/></linearGradient><linearGradient id="Bd" gradientUnits="userSpaceOnUse" x1="660" y1="300" x2="800" y2="760"><stop offset="0" stop-color="#6E4520"/><stop offset="1" stop-color="#3E230D"/></linearGradient><clipPath id="Bcl"><rect width="1024" height="1024" rx="228"/></clipPath></defs><g clip-path="url(#Bcl)"><rect width="1024" height="1024" fill="url(#Bbg)"/><path d="M-60 1080 C220 760 640 600 1120 640 L1120 1080 Z" fill="url(#Bsw)" opacity=".7"/><path d="M250 760 L250 330 Q250 290 290 300 L380 330 L380 760 Z" fill="url(#Ba)"/><path d="M290 300 Q320 290 350 320 L560 600 L512 680 L380 500 L380 330 Z" fill="url(#Bb)"/><path d="M512 680 L470 620 L690 320 Q720 290 750 300 L770 420 Z" fill="url(#Bc)"/><path d="M750 300 Q790 292 790 335 L790 760 L660 760 L660 470 Z" fill="url(#Bd)"/></g></svg><span class="bt">Money<span>Pro</span></span></div>
     <div class="hright"><span class="pill" id="mode">Đang tải…</span><button class="hsearch hfull" data-act="fullscreen" aria-label="Toàn màn hình" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button><button class="hsearch" data-act="opensearch" aria-label="Tìm kiếm"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button></div>
   </header>
   <main id="main"></main>
@@ -1285,6 +1280,26 @@ function renderBudgetLimits(V){
   </section>
 `;
 }
+
+// ---------- Brand: tên & logo app tùy biến ----------
+const LOGO_SVG={bronze:`<svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" aria-hidden="true"><defs><linearGradient id="Bbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFDF8"/><stop offset="1" stop-color="#E6DDD0"/></linearGradient><linearGradient id="Bsw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4EEE4"/><stop offset="1" stop-color="#DCCFBC"/></linearGradient><linearGradient id="Ba" gradientUnits="userSpaceOnUse" x1="230" y1="300" x2="430" y2="760"><stop offset="0" stop-color="#D9A86A"/><stop offset="1" stop-color="#8A5A2E"/></linearGradient><linearGradient id="Bb" gradientUnits="userSpaceOnUse" x1="380" y1="300" x2="560" y2="640"><stop offset="0" stop-color="#5A3516"/><stop offset="1" stop-color="#B98448"/></linearGradient><linearGradient id="Bc" gradientUnits="userSpaceOnUse" x1="480" y1="640" x2="700" y2="300"><stop offset="0" stop-color="#C99558"/><stop offset="1" stop-color="#E2B97E"/></linearGradient><linearGradient id="Bd" gradientUnits="userSpaceOnUse" x1="660" y1="300" x2="800" y2="760"><stop offset="0" stop-color="#6E4520"/><stop offset="1" stop-color="#3E230D"/></linearGradient><clipPath id="Bcl"><rect width="1024" height="1024" rx="228"/></clipPath></defs><g clip-path="url(#Bcl)"><rect width="1024" height="1024" fill="url(#Bbg)"/><path d="M-60 1080 C220 760 640 600 1120 640 L1120 1080 Z" fill="url(#Bsw)" opacity=".7"/><path d="M250 760 L250 330 Q250 290 290 300 L380 330 L380 760 Z" fill="url(#Ba)"/><path d="M290 300 Q320 290 350 320 L560 600 L512 680 L380 500 L380 330 Z" fill="url(#Bb)"/><path d="M512 680 L470 620 L690 320 Q720 290 750 300 L770 420 Z" fill="url(#Bc)"/><path d="M750 300 Q790 292 790 335 L790 760 L660 760 L660 470 Z" fill="url(#Bd)"/></g></svg>`,moneypro:`<svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" aria-hidden="true"><defs><linearGradient id="Mbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD54A"/><stop offset=".55" stop-color="#F2B01E"/><stop offset="1" stop-color="#C9860A"/></linearGradient><radialGradient id="Mgl" cx=".22" cy=".12" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="Mmk" gradientUnits="userSpaceOnUse" x1="0" y1="260" x2="0" y2="760"><stop offset="0" stop-color="#10774A"/><stop offset="1" stop-color="#05442A"/></linearGradient><clipPath id="Mcl"><rect width="1024" height="1024" rx="228"/></clipPath></defs><g clip-path="url(#Mcl)"><rect width="1024" height="1024" fill="url(#Mbg)"/><rect width="1024" height="1024" fill="url(#Mgl)"/><circle cx="512" cy="512" r="340" fill="none" stroke="#FFF3C4" stroke-opacity=".6" stroke-width="16"/><g transform="translate(0 16)" opacity=".22"><path d="M310 690 V400 L512 590 L714 400 V690" fill="none" stroke="#6B4200" stroke-width="88" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M310 690 V400 L512 590 L714 400 V690" fill="none" stroke="url(#Mmk)" stroke-width="88" stroke-linecap="round" stroke-linejoin="round"/><path d="M512 470 L700 282" fill="none" stroke="#FFFFFF" stroke-width="54" stroke-linecap="round"/><path d="M610 262 H722 V374" fill="none" stroke="#FFFFFF" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/></g></svg>`,coinwise:`<svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" aria-hidden="true"><defs><linearGradient id="Lgb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E8A4A"/><stop offset="1" stop-color="#05502C"/></linearGradient><linearGradient id="Lgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E4F2E9"/></linearGradient><linearGradient id="Lgl" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0E8A4A"/><stop offset="1" stop-color="#7CC242"/></linearGradient><linearGradient id="Lgc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16A35A"/><stop offset="1" stop-color="#076436"/></linearGradient><radialGradient id="Lsh" cx=".18" cy=".1" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><clipPath id="Lcl"><rect width="1024" height="1024" rx="228"/></clipPath></defs><g clip-path="url(#Lcl)"><rect width="1024" height="1024" fill="url(#Lgb)"/><rect width="1024" height="1024" fill="url(#Lsh)"/><circle cx="512" cy="546" r="300" fill="#03391F"/><circle cx="512" cy="512" r="300" fill="url(#Lgf)"/><circle cx="512" cy="512" r="300" fill="none" stroke="#FFFFFF" stroke-width="34"/><circle cx="512" cy="512" r="236" fill="none" stroke="#9CCB86" stroke-width="14" stroke-dasharray="4 22" stroke-linecap="round"/><path d="M512 690 V470" stroke="#2E9E52" stroke-width="34" stroke-linecap="round" fill="none"/><path d="M512 560 C420 560 368 498 366 420 C452 418 512 470 512 560 Z" fill="url(#Lgl)"/><path d="M512 500 C512 398 578 330 676 326 C680 428 610 498 512 500 Z" fill="url(#Lgl)"/></g></svg>`};
+const BRAND_COLORS=['#F2B01E','#0B7A41','#1D6FD8','#B3304A','#6A55C2','#10201A'];
+let BRAND_MEM=null;
+function brandOf(V){let b=V&&!V.demo&&V.settings&&V.settings.brand;if(!b)b=BRAND_MEM;if(!b){try{b=JSON.parse(localStorage.getItem('sotien.brand')||'null')}catch(e){}}return Object.assign({name:'MoneyPro',logo:'bronze',color:'#F2B01E',img:''},b||{})}
+function letterLogo(name,c){const ch=((name||'').trim()[0]||'M').toUpperCase();return `<svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="${c}"/><text x="50" y="53" text-anchor="middle" dominant-baseline="central" font-family="Bricolage Grotesque,system-ui,sans-serif" font-weight="700" font-size="60" fill="#fff">${esc(ch)}</text></svg>`}
+function logoHTML(b){if(b.logo==='img'&&b.img)return `<img class="logo" src="${b.img}" alt="" style="border-radius:22%;object-fit:cover">`;if(b.logo==='letter')return letterLogo(b.name,b.color);return LOGO_SVG[b.logo]||LOGO_SVG.bronze}
+function nameHTML(n){const m=String(n).match(/^(\S+?)([A-ZĐ][^\sA-ZĐ]*)$/);return m?esc(m[1])+'<span>'+esc(m[2])+'</span>':esc(n)}
+let _brandKey='';
+function applyBrand(V){const b=brandOf(V);const k=JSON.stringify(b);if(k===_brandKey)return;_brandKey=k;const el=document.querySelector('header .brand');if(el)el.innerHTML=logoHTML(b)+'<span class="bt">'+nameHTML(b.name)+'</span>';try{document.title=b.name}catch(e){}}
+function setBrand(patch){const V=view();const b={...brandOf(V),...patch};BRAND_MEM=b;try{localStorage.setItem('sotien.brand',JSON.stringify(b))}catch(e){}if(!V.demo){S.settings={...S.settings,brand:b};saveSettings()}render()}
+function brandUpload(file){const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const N=128,c=document.createElement('canvas');c.width=c.height=N;const x=c.getContext('2d');const m=Math.min(im.width,im.height);x.drawImage(im,(im.width-m)/2,(im.height-m)/2,m,m,0,0,N,N);let d=c.toDataURL('image/png');if(d.length>60000)d=c.toDataURL('image/jpeg',.86);setBrand({logo:'img',img:d});toast('Đã đổi logo')};im.onerror=()=>toast('Không đọc được ảnh này');im.src=fr.result};fr.readAsDataURL(file)}
+function renderBrandCard(V){const b=brandOf(V);
+  const opt=(v,inner,lbl)=>`<button type="button" class="lp${b.logo===v?' on':''}" data-act="brandlogo" data-v="${v}" aria-label="${lbl}">${inner}</button>`;
+  return `<div class="card brandcard"><div class="flabel">Tên & logo app</div>
+  <div class="brandname"><input class="minput" id="brand-name" maxlength="16" value="${esc(b.name)}" placeholder="Tên app" aria-label="Tên app"><button type="button" class="cta" data-act="brandname">Lưu tên</button></div>
+  <div class="logopick">${opt('bronze',LOGO_SVG.bronze,'Logo chữ M đồng')}${opt('moneypro',LOGO_SVG.moneypro,'Logo chữ M vàng')}${opt('coinwise',LOGO_SVG.coinwise,'Logo đồng xu xanh')}${opt('letter',letterLogo(b.name,b.color),'Logo chữ cái đầu')}${b.img?opt('img',`<img class="logo" src="${b.img}" alt="">`,'Ảnh của tôi'):''}<label class="lp lp-up" aria-label="Tải ảnh logo"><input type="file" id="brand-file" accept="image/*" hidden><span>＋<br>Ảnh</span></label></div>
+  ${b.logo==='letter'?`<div class="swatches">${BRAND_COLORS.map(c=>`<button type="button" style="--c:${c}" class="${b.color===c?'on':''}" data-act="brandcolor" data-v="${c}" aria-label="Màu ${c}"></button>`).join('')}</div>`:''}
+  <small class="muted">Biểu tượng và tên ngoài màn hình chính điện thoại lấy theo bộ cài trên GitHub. Muốn đổi cả chỗ đó, gửi Claude tên và logo mới để làm lại bộ cài.</small></div>`}
 function renderMore(V){
   const bals=balances(V);const lb=lastBackupDays();const n=allTx(V).length;
   return `
@@ -1292,6 +1307,7 @@ function renderMore(V){
   <section class="sec"><h2>Cài đặt</h2>
   <button class="manage" data-act="tab" data-tab="limits">${ico({c:'#D29A12',icon:'chartup',em:'🎯'})}<span><b>Hạn mức chi tiêu</b><small>${V.settings.monthlyBudget?'Tháng này: '+short(V.settings.monthlyBudget):'Chưa đặt hạn mức'}</small></span><span class="chev">›</span></button>
   <button class="manage" data-act="tab" data-tab="cats">${ico({c:'var(--accent)',icon:'star'})}<span><b>Danh mục thu chi</b><small>Nhóm, mục con, biểu tượng, từ khóa nhận diện</small></span><span class="chev">›</span></button>
+    ${renderBrandCard(V)}
   </section>
   <section class="sec"><div class="sec-h"><h2>Ví và tài khoản</h2><button class="link" data-act="addwallet">+ Thêm ví</button></div>
     <div class="list">${bals.map(w=>`<div class="wrow"><input class="minput" data-wname="${esc(w.id)}" id="wn-${esc(w.id)}" value="${esc(w.name)}" aria-label="Tên ví"><input class="minput num" data-winit="${esc(w.id)}" id="wi-${esc(w.id)}" inputmode="decimal" value="${w.init?grp(w.init):''}" placeholder="Số dư đầu" aria-label="Số dư ban đầu"><div class="bal num">Số dư hiện tại: <b>${VND(w.bal)}</b></div></div>`).join('')}</div>
@@ -1829,7 +1845,7 @@ async function doExport(){
   X.utils.book_append_sheet(wb,ws1,'Giao dịch');X.utils.book_append_sheet(wb,ws2,'Theo tháng');X.utils.book_append_sheet(wb,ws3,'Theo danh mục');X.utils.book_append_sheet(wb,ws4,'Khoản vay');X.utils.book_append_sheet(wb,rawBackupSheet(X,V,items),RAW_SHEET);
   const buf=X.write(wb,{bookType:'xlsx',type:'array'});
   const tag=r==='month'?`T${Number(S.txMonth.slice(5))}-${S.txMonth.slice(0,4)}`:r==='3m'?'3-thang':r==='year'?'nam-'+todayStr().slice(0,4):'toan-bo';
-  const fname=`Coinwise_${tag}_${todayStr().split('-').reverse().join('-')}.xlsx`;
+  const fname=`MoneyPro_${tag}_${todayStr().split('-').reverse().join('-')}.xlsx`;
   try{const res=await saveFile(fname,new Blob([buf],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}));
     if(res==='declined'){if(btn){btn.disabled=false;btn.textContent='Xuất Excel'}return}
     if(r==='all')markBackup();closeExport();toast('Đã xuất '+fname)}
@@ -1928,9 +1944,9 @@ function openImport(){
   IMP={step:'pick'};
   $('#cat-root').innerHTML=`<div class="scrim" id="iscrim" style="z-index:25"><div class="sheet" role="dialog" aria-label="Nhập dữ liệu">
     <div class="grab"></div>
-    <div class="xh">${ico({c:'#3B82C4',icon:'transfer',em:'📥'})}<div><b>Nhập dữ liệu từ Excel</b><small class="muted">Dùng file .xlsx đã xuất từ Coinwise</small></div></div>
+    <div class="xh">${ico({c:'#3B82C4',icon:'transfer',em:'📥'})}<div><b>Nhập dữ liệu từ Excel</b><small class="muted">Dùng file .xlsx đã xuất từ MoneyPro (hoặc Coinwise)</small></div></div>
     <div id="imp-body"><label class="filepick"><input type="file" id="imp-file" accept=".xlsx,.xls,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"><span>📂 Chọn file Excel</span></label>
-    <div class="muted small">File xuất từ Coinwise có sẵn trang "Dữ liệu gốc" nên nhập lại chính xác cả danh mục tự tạo, ví, khoản vay và lãi suất. File cũ hơn (không có trang này) vẫn nhập được giao dịch theo tên nhóm và mục con.</div></div>
+    <div class="muted small">File xuất từ app có sẵn trang "Dữ liệu gốc" nên nhập lại chính xác cả danh mục tự tạo, ví, khoản vay và lãi suất. File cũ hơn (không có trang này) vẫn nhập được giao dịch theo tên nhóm và mục con.</div></div>
   </div></div>`;
 }
 function closeImport(){IMP=null;$('#cat-root').innerHTML=''}
@@ -1941,7 +1957,7 @@ function hashId(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(
 async function readImport(file){
   const body=$('#imp-body');body.innerHTML='<div class="muted small">Đang đọc file…</div>';
   let X;try{X=await loadXLSX()}catch(e){body.innerHTML='<div class="muted small">Không tải được bộ đọc Excel. Kiểm tra mạng rồi thử lại.</div>';return}
-  let wb;try{wb=X.read(await file.arrayBuffer(),{type:'array'})}catch(e){body.innerHTML='<div class="muted small">Không đọc được file này. Hãy chọn file .xlsx xuất từ Coinwise.</div>';return}
+  let wb;try{wb=X.read(await file.arrayBuffer(),{type:'array'})}catch(e){body.innerHTML='<div class="muted small">Không đọc được file này. Hãy chọn file .xlsx xuất từ app.</div>';return}
   let items=[],settings=null,mode='raw';
   const raw=wb.Sheets[RAW_SHEET];
   if(raw){const rows=X.utils.sheet_to_json(raw,{header:1,raw:true,defval:''});
@@ -1954,7 +1970,7 @@ async function readImport(file){
     const rows=X.utils.sheet_to_json(ws,{header:1,raw:true,defval:''});const h=rows[0]||[];
     const hn=h.map(c=>String(c).trim().toLowerCase());const ix=(...ns)=>{for(const n of ns){const i=hn.findIndex(c=>c===n||c.startsWith(n+' (')||c.startsWith(n+'('));if(i>=0)return i}return -1};
     const cD=ix('ngày','date'),cG=ix('nhóm','danh mục','category'),cS=ix('mục con'),cN=ix('ghi chú','note'),cW=ix('ví','wallet'),cI=ix('thu','thu nhập','income'),cO=ix('chi','chi tiêu','expense');
-    if(cD<0||(cI<0&&cO<0)){$('#imp-body').innerHTML='<div class="muted small">File không có cột Ngày và Thu/Chi. Hãy dùng file xuất từ Coinwise.</div>';return}
+    if(cD<0||(cI<0&&cO<0)){$('#imp-body').innerHTML='<div class="muted small">File không có cột Ngày và Thu/Chi. Hãy dùng file xuất từ app.</div>';return}
     view();const flat=[...CATS.allExp,...CATS.allInc].flatMap(g=>[g,...g.allSubs]);
     rows.slice(1).forEach((r,i)=>{const d=cellDate(r[cD]);const inc=cellNum(r[cI]),out=cellNum(r[cO]);if(!d||(!inc&&!out))return;
       const t=inc?'inc':'exp',amt=inc||out;const gn=cnorm(String(r[cG]||'')),sn=cnorm(String(r[cS]||''));
@@ -2166,6 +2182,7 @@ function render(){
   if(S.tab!==_lastTab){_lastTab=S.tab;if(window.showHeader)showHeader()}
   const V=view();const main=$('#main');const st=main.scrollTop;
   main.dataset.tab=(S.tab==='stats'&&S.ana==='loans')?'loans':S.tab;
+  applyBrand(V);
   if(S.tab==='home')main.innerHTML=renderHome(V);
   else if(S.tab==='tx')main.innerHTML=renderTx(V);
   else if(S.tab==='more')main.innerHTML=renderMore(V);
@@ -2283,6 +2300,7 @@ document.addEventListener('input',e=>{
 document.addEventListener('change',e=>{
   const t=e.target;
   if(t.id==='imp-file'&&t.files&&t.files[0]){readImport(t.files[0]);return}
+  if(t.id==='brand-file'&&t.files&&t.files[0]){brandUpload(t.files[0]);t.value='';return}
   if(S.tab==='search'&&/^sr-/.test(t.id)){const v=t.value;SR.limit=60;
     if(t.id==='sr-time'){SR.time=v||'all';if(v==='custom'&&!SR.from){SR.from=addMonth(mkey(todayStr()),-1)+'-01';SR.to=todayStr()}}
     else if(t.id==='sr-grp')SR.grp=v;else if(t.id==='sr-w')SR.w=v;else if(t.id==='sr-sort')SR.sort=v||'new';
@@ -2379,6 +2397,9 @@ document.addEventListener('click',e=>{
   else if(act==='drillgo'){S.stView='exp';S.drill=b.dataset.id;S.stMonth=mkey(todayStr());S.tab='stats';$('#main').scrollTop=0;render()}
   else if(act==='addwallet'){ensureReal();const n=S.settings.wallets.length+1;S.settings.wallets=[...S.settings.wallets,{id:'w'+uid(),name:'Ví '+n,init:0}];saveSettings();setMode();render()}
   else if(act==='ai')runAI();
+  else if(act==='brandlogo'){setBrand({logo:b.dataset.v})}
+  else if(act==='brandcolor'){setBrand({logo:'letter',color:b.dataset.v})}
+  else if(act==='brandname'){const v=(($('#brand-name')||{}).value||'').trim().slice(0,16);if(!v){toast('Nhập tên app');return}setBrand({name:v});toast('Đã đổi tên app thành '+v)}
   else if(act==='iconstyle'){const v=b.dataset.v;try{localStorage.setItem('sotien.icon',v)}catch(e){}if(!view().demo){S.settings={...S.settings,iconStyle:v};saveSettings()}ICON_STYLE=v;render();toast(v==='emoji'?'Đã chuyển sang biểu tượng rực rỡ':'Đã chuyển sang biểu tượng tối giản')}
   else if(act==='cattype'){S.catType=b.dataset.v;S.openGroup=null;render()}
   else if(act==='togglegrp'){S.openGroup=S.openGroup===b.dataset.id?null:b.dataset.id;render()}
